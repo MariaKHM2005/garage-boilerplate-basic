@@ -1,10 +1,12 @@
 import Link from 'next/link'
 import { LayoutDashboard, User, Settings } from 'lucide-react'
+import { NotesList } from '@/features/example-feature/notes/components/NotesList'
 
 const navItems = [
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/profile', label: 'Profile', icon: User },
   { href: '/settings', label: 'Settings', icon: Settings },
+  { href: '/notes', label: 'Notes Page', icon: Settings },
 ]
 
 export function Sidebar() {
